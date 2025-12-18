@@ -1,0 +1,315 @@
+:root {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #0b1020;
+  background:
+    radial-gradient(circle at 0 0, #3c4bff 0, transparent 55%),
+    radial-gradient(circle at 100% 0, #ff7eb3 0, transparent 55%),
+    radial-gradient(circle at 50% 100%, #3ce2b8 0, #050814 60%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.app {
+  width: 100%;
+  max-width: 960px;
+}
+
+.app-shell {
+  background: rgba(7, 12, 30, 0.9);
+  backdrop-filter: blur(24px);
+  border-radius: 32px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow:
+    0 24px 60px rgba(0, 0, 0, 0.6),
+    0 0 0 1px rgba(255, 255, 255, 0.02);
+  color: #f6f7ff;
+  padding: 24px 24px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.app-title {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.app-title-pill {
+  align-self: flex-start;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: radial-gradient(circle at 0 0, rgba(255, 255, 255, 0.14), transparent);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(235, 239, 255, 0.72);
+}
+
+.app-title h1 {
+  margin: 0;
+  font-size: 28px;
+  letter-spacing: 0.02em;
+}
+
+.app-mood {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(10, 18, 50, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.app-mood-emoji {
+  font-size: 20px;
+}
+
+.app-mood-label {
+  font-size: 13px;
+  color: rgba(235, 239, 255, 0.82);
+}
+
+.app-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: 20px;
+}
+
+.pet-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.pet-card {
+  position: relative;
+  border-radius: 24px;
+  padding: 18px 18px 16px;
+  background: radial-gradient(circle at 0 0, rgba(126, 206, 255, 0.16), transparent),
+    radial-gradient(circle at 100% 0, rgba(255, 152, 216, 0.2), transparent),
+    linear-gradient(135deg, #0b1024, #131a3a);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.pet-figure-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 0 4px;
+}
+
+.pet-orbit {
+  position: absolute;
+  inset: 0;
+  opacity: 0.28;
+  background:
+    radial-gradient(circle at 50% 0, rgba(255, 255, 255, 0.16), transparent 55%),
+    radial-gradient(circle at 0 100%, rgba(93, 197, 255, 0.16), transparent 60%);
+}
+
+.pet-figure {
+  position: relative;
+  width: 132px;
+  height: 132px;
+  border-radius: 40px;
+  background: radial-gradient(circle at 30% 18%, #ffffff 0, #ffe9f6 45%, #ffd5f0 70%, #ffb4d3 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow:
+    0 18px 40px rgba(0, 0, 0, 0.55),
+    0 0 0 1px rgba(255, 255, 255, 0.18);
+}
+
+.pet-emoji {
+  font-size: 56px;
+}
+
+.pet-caption {
+  position: relative;
+  font-size: 13px;
+  color: rgba(238, 241, 255, 0.78);
+}
+
+.stats-panel,
+.actions-panel {
+  border-radius: 24px;
+  padding: 16px 16px 14px;
+  background: radial-gradient(circle at 0 0, rgba(137, 181, 255, 0.16), transparent),
+    linear-gradient(145deg, #070b19, #060814);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.panel-title {
+  margin: 0 0 12px;
+  font-size: 15px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(208, 217, 255, 0.76);
+}
+
+.stats-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.stat-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.stat-label {
+  font-size: 13px;
+  color: rgba(224, 231, 255, 0.88);
+}
+
+.stat-value {
+  font-size: 12px;
+  color: rgba(224, 231, 255, 0.72);
+}
+
+.stat-bar {
+  position: relative;
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(15, 25, 60, 0.9);
+  overflow: hidden;
+}
+
+.stat-bar-fill {
+  position: absolute;
+  inset: 0;
+  transform-origin: left center;
+  transition: width 220ms ease-out;
+}
+
+.actions-panel {
+  display: flex;
+  flex-direction: column;
+}
+
+.actions-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.action-button {
+  border-radius: 999px;
+  border: 0;
+  padding: 10px 14px;
+  font-size: 14px;
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition:
+    transform 120ms ease-out,
+    box-shadow 160ms ease-out,
+    background 160ms ease-out,
+    color 160ms ease-out;
+}
+
+.action-button-primary {
+  background: linear-gradient(135deg, #ff9c6f, #ff6fb1);
+  color: #1a0612;
+  box-shadow: 0 12px 26px rgba(255, 125, 158, 0.4);
+}
+
+.action-button-secondary {
+  background: linear-gradient(135deg, #1d264d, #151a33);
+  color: rgba(230, 235, 255, 0.92);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.7);
+}
+
+.action-button:hover {
+  transform: translateY(-1px);
+}
+
+.action-button:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+.action-button:focus-visible {
+  outline: 2px solid rgba(255, 255, 255, 0.7);
+  outline-offset: 2px;
+}
+
+@media (max-width: 800px) {
+  body {
+    padding: 16px;
+  }
+
+  .app-shell {
+    padding: 18px 16px 16px;
+    border-radius: 24px;
+  }
+
+  .app-main {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .app-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 480px) {
+  .actions-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .pet-figure {
+    width: 112px;
+    height: 112px;
+    border-radius: 32px;
+  }
+
+  .app-title h1 {
+    font-size: 22px;
+  }
+}
